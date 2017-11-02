@@ -18,3 +18,8 @@
 
    * [Project Propsoal](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Proposal)
    * [Market Survey](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Market-survey)
+
+* [Project diary](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Diary)
+  * [Entry for 25.10.2017](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/diary_25.10.2017)
+  * [Entry for 1.11.2017](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/diary_1.11.2017)
+   
