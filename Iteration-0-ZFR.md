@@ -14,7 +14,7 @@ in this document we are doing the research required to finalize and publish our 
   * [Github Repository](https://github.com/meitarsh/m.s-aluminium-manager-app)
 
 ## Project's meetings diary
-  * [diary](https://github.com/meitarsh/m.s-aluminium-manager-app/tree/master/diary)
+  * [diary](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Diary)
 
 # Next Iteration:
   * [Iteration 1](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-1-MVP)
