@@ -1,0 +1,1 @@
+![Flow Chart](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/flow_chart.png)
