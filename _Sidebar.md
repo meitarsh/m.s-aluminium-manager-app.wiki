@@ -14,7 +14,7 @@
 
 * [Project Management Board](https://github.com/meitarsh/m.s-aluminium-manager-app/projects/1)
 
-* Documents:
+* [Documents:](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documents)
 
    * [Project Propsoal](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Proposal)
    * [Market Survey](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Market-survey)
