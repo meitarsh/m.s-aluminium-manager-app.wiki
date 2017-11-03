@@ -12,7 +12,7 @@
 
   * [Iteration 4 final](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-4-final)
 
-* [Project Management Board](https://github.com/meitarsh/m.s-aluminium-manager-app/projects)
+* [Project Management Board](https://github.com/meitarsh/m.s-aluminium-manager-app/projects/1)
 
 * Documents:
 
