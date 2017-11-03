@@ -1,0 +1,1 @@
+![use cases](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/use-cases.png)
