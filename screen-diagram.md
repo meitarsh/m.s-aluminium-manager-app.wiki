@@ -1,0 +1,1 @@
+![screen diagram](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/screen-diagram.png)
