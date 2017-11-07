@@ -1,2 +1,0 @@
-* [Entry for 25.10.2017](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/diary_25.10.2017)
-* [Entry for 1.11.2017](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/diary_1.11.2017)
