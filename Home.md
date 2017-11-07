@@ -10,7 +10,7 @@ if you have any questions please contact us by e-mail, which is available at our
 
 [Wiki](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki) - acts as table of contents to our project files
 
-[Diary](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Diary) - diary containing inputs that we learnt and had during our project meetings
+[Diary](https://calendar.google.com/calendar/embed?src=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com&ctz=Europe/Athens) - diary containing inputs that we learnt and had during our project meetings
 
 [Documents](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documents) - project documentation
 
