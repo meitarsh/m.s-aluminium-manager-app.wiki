@@ -27,7 +27,7 @@
    * [Use Cases](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/use-cases) 
    * [Relation Table](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Relation-Table)
 
-* [Project diary](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Diary)
+* [Project diary](https://calendar.google.com/calendar/embed?src=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com&ctz=Europe/Athens)
   * [Entry for 25.10.2017](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/diary_25.10.2017)
   * [Entry for 1.11.2017](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/diary_1.11.2017)
    
