@@ -28,8 +28,8 @@
    * [Relation Table](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Relation-Table)
 
 * [Project diary](https://calendar.google.com/calendar/embed?src=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com&ctz=Europe/Athens)
-  * [Entry for 24.8.2017](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MmV1ODV2Zmh0ajI3aTVldGNlNHIxZTNrMDggdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&tmsrc=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com)
-  * [Entry for 7.9.2017](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MDZib2trYzlmNmdvbmo5NGIzZGllbmZ2MGsgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&tmsrc=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com)
-  * [Entry for 25.10.2017](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=Mm8xOW81N2sxcDd0Zmh1bDhoNDF1cGtlNWogdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&tmsrc=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com)
-  * [Entry for 1.11.2017](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=NjhyNHZsZ2hxdnFlcmIzMnBiMmk1ZHE5YTIgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&tmsrc=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com)
+  * [Entry for 24.8.2017](https://calendar.google.com/calendar/event?eid=MmV1ODV2Zmh0ajI3aTVldGNlNHIxZTNrMDggdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
+  * [Entry for 7.9.2017](https://calendar.google.com/calendar/event?eid=MDZib2trYzlmNmdvbmo5NGIzZGllbmZ2MGsgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
+  * [Entry for 25.10.2017](https://calendar.google.com/calendar/event?eid=Mm8xOW81N2sxcDd0Zmh1bDhoNDF1cGtlNWogdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
+  * [Entry for 1.11.2017]((https://calendar.google.com/calendar/event?eid=NjhyNHZsZ2hxdnFlcmIzMnBiMmk1ZHE5YTIgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
    
