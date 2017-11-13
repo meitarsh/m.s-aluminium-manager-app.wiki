@@ -17,7 +17,6 @@
 * [Documents:](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documents)
 
    * [Project Propsoal](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Proposal)
-   * [Market Survey](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Market-survey)
 
 * [Software Design:](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Software-Design)
    * [Flow Chart](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/flow-chart)
