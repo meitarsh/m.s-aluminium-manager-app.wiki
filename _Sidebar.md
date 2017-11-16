@@ -20,12 +20,12 @@
 
 * [Software Design:](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Software-Design)
    * Pre-release speculated software design
-    * [Flow Chart](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/flow-chart)
-    * [Screen Diagram](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/screen-diagram)
-    * [Sequence Diagram](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/sequence-diagram)
-    * [UML](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML-class-diagram)
-    * [Use Cases](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/use-cases) 
-    * [Relation Table](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Relation-Table)
+     * [Flow Chart](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/flow-chart)
+     * [Screen Diagram](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/screen-diagram)
+     * [Sequence Diagram](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/sequence-diagram)
+     * [UML](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML-class-diagram)
+     * [Use Cases](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/use-cases) 
+     * [Relation Table](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Relation-Table)
 
 * [Project diary](https://calendar.google.com/calendar/embed?src=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com&ctz=Europe/Athens)
   * [Entry for 24.8.2017](https://calendar.google.com/calendar/event?eid=MmV1ODV2Zmh0ajI3aTVldGNlNHIxZTNrMDggdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
