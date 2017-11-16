@@ -26,6 +26,8 @@
      * [UML](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML-class-diagram)
      * [Use Cases](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/use-cases) 
      * [Relation Table](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Relation-Table)
+   * Mid development software design
+     * [UML for 16.11.17](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_16.11.17)
 
 * [Project diary](https://calendar.google.com/calendar/embed?src=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com&ctz=Europe/Athens)
   * [Entry for 24.8.2017](https://calendar.google.com/calendar/event?eid=MmV1ODV2Zmh0ajI3aTVldGNlNHIxZTNrMDggdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
