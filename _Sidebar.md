@@ -2,38 +2,34 @@
 
 * [Iterations:](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iterations)
 
-  * [Iteration 0 ZFR](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-0-ZFR)
+  * [![Iteration 0 ZFR](https://img.shields.io/badge/Iteration%200-ZFR-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-0-ZFR)
+  * [![Iteration 1 MVP](https://img.shields.io/badge/Iteration%201-MVP-yellowgreen.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-1-MVP)
+  * [![Iteration 2 alpha](https://img.shields.io/badge/Iteration%202-Alpha-yellow.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-2-alpha)
+  * [![Iteration 3 beta](https://img.shields.io/badge/Iteration%203-Beta-orange.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-3-beta)
+  * [![Iteration 4 final](https://img.shields.io/badge/Iteration%204-Final!-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-4-final)
 
-  * [Iteration 1 MVP](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-1-MVP)
+* [![Project Management Board](https://img.shields.io/badge/Project%20Management%20Board-On%20demand-lightgrey.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/projects/1)
 
-  * [Iteration 2 alpha](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-2-alpha)
+* [Documents: ](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documents)
 
-  * [Iteration 3 beta](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-3-beta)
-
-  * [Iteration 4 final](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Iteration-4-final)
-
-* [Project Management Board](https://github.com/meitarsh/m.s-aluminium-manager-app/projects/1)
-
-* [Documents:](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documents)
-
-   * [Project Propsoal](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Proposal)
+   * [![Project Propsoal](https://img.shields.io/badge/Document-Project%20Proposal-red.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Proposal)
 
 * [Software Design:](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Software-Design)
-   * Pre-release speculated software design
-     * [Flow Chart](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/flow-chart)
-     * [Screen Diagram](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/screen-diagram)
-     * [Sequence Diagram](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/sequence-diagram)
-     * [UML](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML-class-diagram)
-     * [Use Cases](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/use-cases) 
-     * [Relation Table](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Relation-Table)
-   * Mid development software design
-     * [UML for 16.11.17](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_16.11.17)
+   * ![pre-release](https://img.shields.io/badge/Pre--release-Software%20Design-blue.svg)
+     * [![Flow Chart](https://img.shields.io/badge/Software--Design-Flow%20Chart-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/flow-chart)
+     * [![Screen Diagram](https://img.shields.io/badge/Software--Design-Screen%20Diagram-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/screen-diagram)
+     * [![Sequence Diagram](https://img.shields.io/badge/Software--Design-Sequence%20Diagram-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/sequence-diagram)
+     * [![UML](https://img.shields.io/badge/Software--Design-UML-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML-class-diagram)
+     * [![Use Cases](https://img.shields.io/badge/Software--Design-Use%20Cases-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/use-cases) 
+     * [![Relation Table](https://img.shields.io/badge/Software--Design-Relation%20Tables-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Relation-Table)
+   * ![Mid development software design](https://img.shields.io/badge/Mid--development-Software--Design-blue.svg)
+     * [![UML for 16.11.17](https://img.shields.io/badge/Software--Design-UML--16.11.17-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_16.11.17)
 
-* [Project diary](https://calendar.google.com/calendar/embed?src=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com&ctz=Europe/Athens)
-  * [Entry for 24.8.2017](https://calendar.google.com/calendar/event?eid=MmV1ODV2Zmh0ajI3aTVldGNlNHIxZTNrMDggdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
-  * [Entry for 7.9.2017](https://calendar.google.com/calendar/event?eid=MDZib2trYzlmNmdvbmo5NGIzZGllbmZ2MGsgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
-  * [Entry for 25.10.2017](https://calendar.google.com/calendar/event?eid=Mm8xOW81N2sxcDd0Zmh1bDhoNDF1cGtlNWogdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
-  * [Entry for 1.11.2017](https://calendar.google.com/calendar/event?eid=NjhyNHZsZ2hxdnFlcmIzMnBiMmk1ZHE5YTIgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
-  * [Entry for 15.11.2017](https://calendar.google.com/calendar/event?eid=NWFsOTAydmxqcGJicHMxMXRrN2w2azRlM3YgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
-  * [Entry for 26.11.2017](https://calendar.google.com/calendar/event?eid=MGhraXI3dGpuZ242NDhwdjlrczBlNW5ydWYgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
+* [![Project diary](https://img.shields.io/badge/Diary-On%20demand-blue.svg)](https://calendar.google.com/calendar/embed?src=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com&ctz=Europe/Athens)
+  * [![Entry for 24.8.2017](https://img.shields.io/badge/Entry-24.08.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MmV1ODV2Zmh0ajI3aTVldGNlNHIxZTNrMDggdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
+  * [![Entry for 7.9.2017](https://img.shields.io/badge/Entry-7.09.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MDZib2trYzlmNmdvbmo5NGIzZGllbmZ2MGsgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
+  * [![Entry for 25.10.2017](https://img.shields.io/badge/Entry-25.10.17-blue.svg)](https://calendar.google.com/calendar/event?eid=Mm8xOW81N2sxcDd0Zmh1bDhoNDF1cGtlNWogdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
+  * [![Entry for 1.11.2017](https://img.shields.io/badge/Entry-1.11.17-blue.svg)](https://calendar.google.com/calendar/event?eid=NjhyNHZsZ2hxdnFlcmIzMnBiMmk1ZHE5YTIgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
+  * [![Entry for 15.11.2017](https://img.shields.io/badge/Entry-15.11.17-blue.svg)](https://calendar.google.com/calendar/event?eid=NWFsOTAydmxqcGJicHMxMXRrN2w2azRlM3YgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
+  * [![Entry for 26.11.2017](https://img.shields.io/badge/Entry-26.11.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MGhraXI3dGpuZ242NDhwdjlrczBlNW5ydWYgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
    
