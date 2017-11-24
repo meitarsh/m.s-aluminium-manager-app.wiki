@@ -35,5 +35,5 @@
   * [Entry for 25.10.2017](https://calendar.google.com/calendar/event?eid=Mm8xOW81N2sxcDd0Zmh1bDhoNDF1cGtlNWogdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
   * [Entry for 1.11.2017](https://calendar.google.com/calendar/event?eid=NjhyNHZsZ2hxdnFlcmIzMnBiMmk1ZHE5YTIgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
   * [Entry for 15.11.2017](https://calendar.google.com/calendar/event?eid=NWFsOTAydmxqcGJicHMxMXRrN2w2azRlM3YgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
-
+  * [Entry for 26.11.2017](https://calendar.google.com/calendar/event?eid=MGhraXI3dGpuZ242NDhwdjlrczBlNW5ydWYgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
    
