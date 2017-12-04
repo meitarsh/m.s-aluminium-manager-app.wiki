@@ -24,6 +24,7 @@
      * [![Relation Table](https://img.shields.io/badge/Software--Design-Relation%20Tables-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Relation-Table)
    * ![Mid development software design](https://img.shields.io/badge/Mid--development-Software--Design-blue.svg)
      * [![UML for 16.11.17](https://img.shields.io/badge/Software--Design-UML--16.11.17-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_16.11.17)
+     * [![UML for 4.12.17](https://img.shields.io/badge/Software--Design-UML--4.12.17-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_4_12_17)
 
 * [![Project diary](https://img.shields.io/badge/Diary-On%20demand-blue.svg)](https://calendar.google.com/calendar/embed?src=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com&ctz=Europe/Athens)
   * [![Entry for 24.8.2017](https://img.shields.io/badge/Entry-24.08.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MmV1ODV2Zmh0ajI3aTVldGNlNHIxZTNrMDggdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
