@@ -27,6 +27,8 @@
      * [![UML for 4.12.17](https://img.shields.io/badge/Software--Design-UML--4.12.17-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_4_12_17)
      * [![UML for 11.12.17](https://img.shields.io/badge/Software--Design-UML--11.12.17-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_11_12_17)
 
+* [![Application API](https://img.shields.io/badge/Application-API-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/API)
+
 * [![Project diary](https://img.shields.io/badge/Diary-On%20demand-blue.svg)](https://calendar.google.com/calendar/embed?src=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com&ctz=Europe/Athens)
   * [![Entry for 24.8.2017](https://img.shields.io/badge/Entry-24.08.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MmV1ODV2Zmh0ajI3aTVldGNlNHIxZTNrMDggdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
   * [![Entry for 7.9.2017](https://img.shields.io/badge/Entry-7.09.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MDZib2trYzlmNmdvbmo5NGIzZGllbmZ2MGsgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
