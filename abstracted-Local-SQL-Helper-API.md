@@ -32,6 +32,7 @@ upon implentation of the following, you have a fully functional SQLite driver
    `if db is not null, it will drop the entire database, considered a safe call because it checks if database exists before attempting to delete it, doesn't return anything`
 
 ## clearDB()
+
    ` a similar call to previous function (deletes all rows on our database), doesn't check if DB exists - should be used with care, doesn't return anything`
 
 ## createDB(db:SQLiteDatabase,variables: HashMap<String,String>)
