@@ -17,3 +17,5 @@ if you have any questions please contact us by e-mail, which is available at our
 [Issue board](https://github.com/meitarsh/m.s-aluminium-manager-app/issues) - issue management board
 
 [Project Management Board](https://github.com/meitarsh/m.s-aluminium-manager-app/projects/1) - exactly as it sounds
+
+[We also documented our application by wrapping it around self-made API call! read here](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/API)
