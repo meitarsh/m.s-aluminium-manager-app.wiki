@@ -6,3 +6,9 @@ SQL connection object,acting as a service..](https://github.com/meitarsh/m.s-alu
 
 [Offline mode service, responsible for syncing with local and remote database](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Offline-mode-service)
 
+
+**The offline mode service needs the cache command database implentation (cache_server_commands.kt, cache_command.kt) in order to save remote SQL commands on the local database in case execution can't be done**
+
+
+
+``Application is written on the API by implenting the client's database as both LOCAL and REMOTE database classes, on along with Users database for login username/password memory``
