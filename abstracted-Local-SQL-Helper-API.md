@@ -4,7 +4,7 @@ This class is an abstraction of ANY local SQLite database driver
 
 # Requirements
 
-###Constructor: (context: Context, DATABASE_NAME: String, null, version: Int,TABLE_NAME:String) 
+### Constructor: (context: Context, DATABASE_NAME: String, null, version: Int,TABLE_NAME:String) 
      context is the Application Context object that is represented by Activity.baseContext, is needed to access the strings resources
      DATABASE_NAME is the file name (NOT PATH!) that the database will be written into
      version is the database version, every db upgrade we should increase it by 1
@@ -12,13 +12,13 @@ This class is an abstraction of ANY local SQLite database driver
 
 after calling the Constructor, we MUST call the following function to complete database initation
 
-###init_vector_of_variables(vector:Vector<String>)
+### init_vector_of_variables(vector:Vector<String>)
   vector: a vector that has ALL the table columns variables (without their datatype) written in pure string format
   e.g : [ {"_id"},{"name"},{"last_name"},{"job"} ]
 
 init_vector_of_variables(vector:Vector<String>) calls OnCreate(db:SQLiteDatabase) by itself using the virtual call
 
-###therefore we should implement OnCreate, therefore it is an abstract function
+### therefore we should implement OnCreate, therefore it is an abstract function
 
 our implitation of OnCreate(db:SQLiteDatabase) should do the following:
 create a HashMap object that its keys corresponds to the variable name on our database (e.g "_id") and the value corresponds to the variable type (e.g " INTEGER PRIMARY KEY AUTOINCREMENT") in SQLite language
