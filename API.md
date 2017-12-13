@@ -16,3 +16,5 @@ SQL connection object,acting as a service..](https://github.com/meitarsh/m.s-alu
 
 
 [Implementing a new table guide](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Adding-new-table)
+
+[Configurating the application via Android resource files!](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/String-files)
