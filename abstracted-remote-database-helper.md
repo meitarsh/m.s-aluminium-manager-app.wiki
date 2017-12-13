@@ -1,4 +1,4 @@
-## Remote SQL Helper Class (remote_helper.kt)
+## [Remote SQL Helper](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/abstraction_classes/remote_helper.kt) Class ([remote_helper.kt](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/abstraction_classes/remote_helper.kt))
   actually more of a interface
 
 is an abstract class defining what is expected on the software when calling for updates or database read
@@ -14,13 +14,13 @@ is an abstract class defining what is expected on the software when calling for 
 
 ## protected abstract fun push_update(obj: table_dataclass, map:HashMap<String,String>, context: Context)
   ` in this stage, we should read the object and see if it is matching our data type, and send its values to the `
-   `remote database using the remote_SQL_Helper class`
-# END remote_helper.kt
+   `remote database using the [remote_SQL_Helper](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/services/remote_SQL_Helper.kt) class`
+# END [remote_helper.kt](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/abstraction_classes/remote_helper.kt)
 
 
 
-## table dataclass object interface (table_dataclass.kt)
-  actually more of a interface of what is expected on basic database respentation of an item (be it remote or local)
+## [table dataclass](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/abstraction_classes/table_dataclass.kt) object interface ([table_dataclass.kt](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/abstraction_classes/table_dataclass.kt))
+  actually more of a interface of what is expected on basic database representation of an item (be it remote or local)
 
 # Requirements 
 
@@ -30,10 +30,10 @@ is an abstract class defining what is expected on the software when calling for 
 ## public fun copy(): table_dataclass 
    ` a copy constructor`
 
-# END table_dataclass.kt
+# END [table_dataclass.kt](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/abstraction_classes/table_dataclass.kt)
 
 
-## remote SQL Helper (remote_SQL_Helper.kt)
+## remote SQL Helper ([remote_SQL_Helper.kt](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/services/remote_SQL_Helper.kt))
   an object representing a connection to MSSQL database using jtds driver, every function is done on a companion object therefore we are not required to create an objectified manner of this class
 
 ## fun getusername():String
@@ -48,7 +48,7 @@ is an abstract class defining what is expected on the software when calling for 
 # Requirement to applicance function!
 ## fun Connect(con:Context,user: String, pass: String): Boolean
    ` a function that connects to the database using the specified username and password, context is sent to load `
-    `configuration values, returns true if connection was successfull with specified username and password, false otherwise`
+    `configuration values, returns true if connection was successful with specified username and password, false otherwise`
 
 ## fun get_all_table(db: String, table: String): Vector<HashMap<String, String>>
     `gives me all the database values from the database and table sent as parameters in a Vector (representing rows) of Hashmap (representing columns), keys in the hashmap represent variable name, the value represents the `
