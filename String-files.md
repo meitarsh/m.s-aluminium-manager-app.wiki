@@ -1,5 +1,3 @@
-# Abstract
-
 Most of our application behavior is configured via the XML files in /res/values/
 
 such as
