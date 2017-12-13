@@ -1,4 +1,4 @@
-## Local SQL Helper class  ( local_SQL_Helper.kt)
+## [Local SQL Helper](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/abstraction_classes/local_SQL_Helper.kt) class  ( [local_SQL_Helper.kt](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/abstraction_classes/local_SQL_Helper.kt))
 
 This class is an abstraction of ANY local SQLite database driver
 
