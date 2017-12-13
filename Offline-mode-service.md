@@ -23,7 +23,7 @@ This service does the following : upon configuration from within the settings [S
 ## fun push_update_command(db: String, table: String, where_clause: String, compare_to: Array<String>, type: String, update_to: HashMap<String, String>):String
 ## fun push_remove_command(db: String, table: String, where_clause: String, compare_to: Array<String>, type: String):String
 ## public fun general_push_command(command:String, username:String):String
-   `pushes an add matching the remote_SQL_connection criteria to the offline mode service, which will be done within syncing time or if there is no syncing time set, it is done on the spot, returns a string to be printed in Toast as a UI experience flag`
+   `pushes an data modify query matching the remote_SQL_connection criteria to the offline mode service, which will be done within syncing time or if there is no syncing time set - it is done immediately, returns a string to be printed in a Toast as a UI experience flag`
 
 ## private fun get_DB_string(): String
    `gets all the pushed commands that weren't executed or were failed on execution`
