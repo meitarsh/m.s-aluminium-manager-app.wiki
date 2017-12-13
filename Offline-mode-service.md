@@ -1,6 +1,6 @@
-## Offline mode service (offline_mode_service.kt)
+## [Offline mode](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/services/offline_mode_service.kt) service ([offline_mode_service.kt](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/java/com/example/chaosruler/msa_manager/services/offline_mode_service.kt))
 
-This service does the following : upon configuration from within the settings SharedPreferences update it decides what the sync time will be and automaticily syncs at the requested time interval, it may also give the option of manual sync call, all the calls are threadded
+This service does the following : upon configuration from within the settings [SharedPreferences](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/src/app/src/main/res/values/SharedPrefKeys.xml) update it decides what the sync time will be and automaticily syncs at the requested time interval, it may also give the option of manual sync call, all the calls are threadded
 
 # Requirements
 
