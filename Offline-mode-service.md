@@ -38,13 +38,15 @@ This service does the following : upon configuration from within the settings [S
   ` threaded function to sync all local databases with remote, reports when done on intent`
 
 ## public fun sync_local()
+
     `similar to previous function, only not reporting when done`
 
 ##  public fun db_sync_func(context: Context,intent: Intent)
 `    not threaded function to do the same call as previous function, reports on intent when done`
 
 ## private fun db_sync_func_without_mark()
-    similar to previous function, no mark done to intent to report when done
+
+    `similar to previous function, no mark done to intent to report when done`
 
 
 
