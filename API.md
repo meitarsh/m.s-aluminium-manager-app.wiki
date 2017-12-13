@@ -12,3 +12,7 @@ SQL connection object,acting as a service..](https://github.com/meitarsh/m.s-alu
 
 
 ``Application is written on the API by implenting the client's database as both LOCAL and REMOTE database classes, on along with Users database for login username/password memory``
+
+
+
+[Implementing a new table guide](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Adding-new-table)
