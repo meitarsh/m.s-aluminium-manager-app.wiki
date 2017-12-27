@@ -36,6 +36,6 @@
   * [![Entry for 1.11.2017](https://img.shields.io/badge/Entry-1.11.17-blue.svg)](https://calendar.google.com/calendar/event?eid=NjhyNHZsZ2hxdnFlcmIzMnBiMmk1ZHE5YTIgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
   * [![Entry for 15.11.2017](https://img.shields.io/badge/Entry-15.11.17-blue.svg)](https://calendar.google.com/calendar/event?eid=NWFsOTAydmxqcGJicHMxMXRrN2w2azRlM3YgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
   * [![Entry for 26.11.2017](https://img.shields.io/badge/Entry-26.11.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MGhraXI3dGpuZ242NDhwdjlrczBlNW5ydWYgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
-* [![Entry for 20.12.2017](https://img.shields.io/badge/Entry-20.12.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MjVlb2s3Ym1wa2NiZTlsMmRsbTMzOGthbTcgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
+  * [![Entry for 20.12.2017](https://img.shields.io/badge/Entry-20.12.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MjVlb2s3Ym1wa2NiZTlsMmRsbTMzOGthbTcgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
 
    
