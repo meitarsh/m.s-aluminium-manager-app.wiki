@@ -12,7 +12,7 @@
 
 * [Documents: ](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documents)
 
-   * [![Project Propsoal](https://img.shields.io/badge/Document-Project%20Proposal-red.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Proposal)
+   * [![Project Propsoal](https://img.shields.io/badge/Document-Project%20Documentation-red.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Proposal)
 
 * [Software Design:](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Software-Design)
    * ![pre-release](https://img.shields.io/badge/Pre--release-Software%20Design-blue.svg)
