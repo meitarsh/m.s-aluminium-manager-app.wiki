@@ -12,7 +12,7 @@ if you have any questions please contact us by e-mail, which is available at our
 
 [Diary](https://calendar.google.com/calendar/embed?src=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com&ctz=Europe/Athens) - diary containing inputs that we learnt and had during our project meetings
 
-[Documents](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documents) - project documentation
+[Documents](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documentation) - project documentation
 
 [Issue board](https://github.com/meitarsh/m.s-aluminium-manager-app/issues) - issue management board
 
