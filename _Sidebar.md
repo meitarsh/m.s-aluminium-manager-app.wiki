@@ -10,9 +10,8 @@
 
 * [![Project Management Board](https://img.shields.io/badge/Project%20Management%20Board-On%20demand-lightgrey.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/projects/1)
 
-* [Documents: ](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documents)
 
-   * [![Project Propsoal](https://img.shields.io/badge/Document-Project%20Documentation-red.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documentation)
+* [![Project Propsoal](https://img.shields.io/badge/Document-Project%20Documentation-red.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documentation)
 
 * [Software Design:](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Software-Design)
    * ![pre-release](https://img.shields.io/badge/Pre--release-Software%20Design-blue.svg)
