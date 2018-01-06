@@ -26,11 +26,13 @@
      * [![UML for 16.11.17](https://img.shields.io/badge/Software--Design-UML--16.11.17-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_16.11.17)
      * [![UML for 4.12.17](https://img.shields.io/badge/Software--Design-UML--4.12.17-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_4_12_17)
      * [![UML for 11.12.17](https://img.shields.io/badge/Software--Design-UML--11.12.17-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_11_12_17)
+     * [![Relation_6_1_18](https://img.shields.io/badge/Relation%20table-6--1--18-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Relation_table_6_1_18)
     *  ![UML 27_12_17](https://img.shields.io/badge/UML-27--12--17-green.svg)
         * [![UML 27_12_17](https://img.shields.io/badge/UML-Level%201-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_Level_1_27_12_17)
         * [![UML 27_12_17](https://img.shields.io/badge/UML-Level%202-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_Level_2_27_12_17)
         * [![UML 27_12_17](https://img.shields.io/badge/UML-Level%203-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_Level_3_27_12_17)
         * [![UML 27_12_17](https://img.shields.io/badge/UML-Level%204-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_Level_4_27_12_17)
+
 
 * [![Application API](https://img.shields.io/badge/Application-API-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/API)
 
