@@ -21,4 +21,4 @@ if you have any questions please contact us by e-mail, which is available at our
 [We also documented our application by wrapping it around self-made API call! read here](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/API)
 
 
-[And documented our code for you](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/docs/javadoc/app/index.html)
+[And documented our code for you](http://htmlpreview.github.io/?https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/docs/javadoc/app/index.html)
