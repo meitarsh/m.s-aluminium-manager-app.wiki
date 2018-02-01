@@ -12,6 +12,9 @@
 
 
 * [![Project Propsoal](https://img.shields.io/badge/Document-Project%20Documentation-red.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Documentation)
+* [![Alpha video](https://img.shields.io/badge/Alpha-video-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Alpha_video)
+
+
 
 * [Software Design:](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Software-Design)
    * ![pre-release](https://img.shields.io/badge/Pre--release-Software%20Design-blue.svg)
