@@ -51,4 +51,4 @@
   * [![Entry for 20.12.2017](https://img.shields.io/badge/Entry-20.12.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MjVlb2s3Ym1wa2NiZTlsMmRsbTMzOGthbTcgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
   * [![Entry for 27.12.2017](https://img.shields.io/badge/Entry-27.12.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MzdtNjNydXBhdTNxMzZlamdlamp1YXJnNTIgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
   * [![Entry for 25.1.2018](https://img.shields.io/badge/Entry-25.1.18-blue.svg)](https://www.google.com/calendar/event?eid=NWppM2hzNXVyYm1tNDBocHF1NDl0MXZ2ZHEgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
-   
+  * [![Entry for 4.2.2018](https://img.shields.io/badge/Entry-4.2.18-blue.svg)](https://calendar.google.com/calendar/event?eid=MTljbW84NjI1M2dmcW9yYzhwMjFndnM5OTYgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)   
