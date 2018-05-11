@@ -52,3 +52,11 @@
   * [![Entry for 27.12.2017](https://img.shields.io/badge/Entry-27.12.17-blue.svg)](https://calendar.google.com/calendar/event?eid=MzdtNjNydXBhdTNxMzZlamdlamp1YXJnNTIgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
   * [![Entry for 25.1.2018](https://img.shields.io/badge/Entry-25.1.18-blue.svg)](https://www.google.com/calendar/event?eid=NWppM2hzNXVyYm1tNDBocHF1NDl0MXZ2ZHEgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)
   * [![Entry for 4.2.2018](https://img.shields.io/badge/Entry-4.2.18-blue.svg)](https://calendar.google.com/calendar/event?eid=MTljbW84NjI1M2dmcW9yYzhwMjFndnM5OTYgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)   
+  * [![Entry for 14.2.2018](https://img.shields.io/badge/Entry-14.2.18-blue.svg)](https://calendar.google.com/calendar/event?eid=MHNwZWZ0c2xjYWcwcjRmNzV1bGx1dTBuY3YgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)  
+  * [![Entry for 6.3.2018](https://img.shields.io/badge/Entry-6.3.18-blue.svg)](https://calendar.google.com/calendar/event?eid=MW5laGNmcWw3bjRyb2NkOWFsNWU5bTBwMGEgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)  
+  * [![Entry for 14.3.2018](https://img.shields.io/badge/Entry-14.3.18-blue.svg)](https://calendar.google.com/calendar/event?eid=M2tpYmo1MDR1dmFkbzg2MWg5OW9uZzM4MmYgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)  
+  * [![Entry for 23.3.2018](https://img.shields.io/badge/Entry-23.3.18-blue.svg)](https://calendar.google.com/calendar/event?eid=NjlnaW8zdTVkbzZpdWZqcnFubDFkbW9uajggdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)  
+  * [![Entry for 26.4.2018](https://img.shields.io/badge/Entry-26.4.18-blue.svg)](https://calendar.google.com/calendar/event?eid=NmlybzU2Y3M3bW1tYzd1bjhjOGJqZmIxYmIgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)  
+  * [![Entry for 3.5.2018](https://img.shields.io/badge/Entry-3.5.18-blue.svg)](https://calendar.google.com/calendar/event?eid=MmRqbmd1MXI4a2JlYTliajdxZXI3M2FxcjAgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)  
+  * [![Entry for 10.5.2018](https://img.shields.io/badge/Entry-10.5.18-blue.svg)](https://calendar.google.com/calendar/event?eid=MDR1b2MwOTR1anFtNGRzcDI2Y2piZWx1bGQgdDFmMm9qdjVhcnJxb25laTZoMDlpNWZsZDBAZw&ctz=Europe/Athens)  
+
