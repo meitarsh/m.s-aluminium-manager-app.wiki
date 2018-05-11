@@ -35,6 +35,8 @@
         * [![UML 27_12_17](https://img.shields.io/badge/UML-Level%203-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_Level_3_27_12_17)
         * [![UML 27_12_17](https://img.shields.io/badge/UML-Level%204-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_Level_4_27_12_17)
     * [![UML 11_5_18](https://img.shields.io/badge/UML-11--05--18-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_11_5_2018.jpeg)
+    * [![Flowchart 11_5_18](https://img.shields.io/badge/flowchart-11--05--18-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Flowchart_11_5_18)
+
 
 <!--
 * [![Application API](https://img.shields.io/badge/Application-API-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/API)
