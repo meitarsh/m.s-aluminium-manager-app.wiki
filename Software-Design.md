@@ -1,4 +1,3 @@
-
 * [Software Design:](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Software-Design)
    * ![pre-release](https://img.shields.io/badge/Pre--release-Software%20Design-blue.svg)
      * [![Flow Chart](https://img.shields.io/badge/Software--Design-Flow%20Chart-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/flow-chart)
@@ -17,4 +16,11 @@
         * [![UML 27_12_17](https://img.shields.io/badge/UML-Level%202-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_Level_2_27_12_17)
         * [![UML 27_12_17](https://img.shields.io/badge/UML-Level%203-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_Level_3_27_12_17)
         * [![UML 27_12_17](https://img.shields.io/badge/UML-Level%204-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_Level_4_27_12_17)
+    * [![UML 11_5_18](https://img.shields.io/badge/UML-11--05--18-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_11_5_2018.jpeg)
+    * [![Flowchart 11_5_18](https://img.shields.io/badge/flowchart-11--05--18-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Flowchart_11_5_18)
 
+
+<!--
+* [![Application API](https://img.shields.io/badge/Application-API-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/API)
+-->
+* [![Code doc](https://img.shields.io/badge/Code-Doc-blue.svg)](http://htmlpreview.github.io/?https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/docs/javadoc/index.html)
