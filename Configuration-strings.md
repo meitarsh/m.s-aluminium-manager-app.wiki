@@ -22,6 +22,8 @@
 
    encryption_enabled (boolean) - if encryption to local sqlite database is enabled or not
 
+   encryption_bits (integer) - the key's length in bits, must be above 0, power of 2, above 64 (criteria - AES)
+
 * OfflineService.txt.xml (used to be parsed in text mode)
 
   boot_completed - preperation for "always on" service to be enabled on application, disabled mid production due 
