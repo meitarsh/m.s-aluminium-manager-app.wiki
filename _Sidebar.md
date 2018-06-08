@@ -42,6 +42,7 @@
 * [![Application API](https://img.shields.io/badge/Application-API-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/API)
 -->
 * [![Code doc](https://img.shields.io/badge/Code-Doc-blue.svg)](http://htmlpreview.github.io/?https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/docs/javadoc/index.html)
+* [![Configuration strings](https://img.shields.io/badge/Configuation-Strings-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Configuration-strings)
 
 * [![Project diary](https://img.shields.io/badge/Diary-On%20demand-blue.svg)](https://calendar.google.com/calendar/embed?src=t1f2ojv5arrqonei6h09i5fld0%40group.calendar.google.com&ctz=Europe/Athens)
   * [![Entries for Acedamic advisors](https://img.shields.io/badge/Meetings-Acedamic%20advisor-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/weekly_with_acedamic_advisor) 
