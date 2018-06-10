@@ -52,7 +52,7 @@
       * [Syncable tables dependecies](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/syncable_database_dependecies.pdf)
       * [table dataclass dependecies](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/table_dataclass_dependecies.pdf)
       * [Package dependecies](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/package_dependecies.pdf)
-
+  * [SQL diagram for 10-6-2018](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/db_schema_10_06_18.pdf)
 <!--
 * [![Application API](https://img.shields.io/badge/Application-API-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/API)
 -->
