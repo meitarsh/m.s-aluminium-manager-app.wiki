@@ -36,7 +36,22 @@
         * [![UML 27_12_17](https://img.shields.io/badge/UML-Level%204-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/UML_Level_4_27_12_17)
     * [![UML 11_5_18](https://img.shields.io/badge/UML-11--05--18-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_11_5_2018.jpeg)
     * [![Flowchart 11_5_18](https://img.shields.io/badge/flowchart-11--05--18-green.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/Flowchart_11_5_18)
-
+  * UML for 10-6-2018
+    * functions, classes and datatypes
+      * [Abstraction package](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/abstraction_package.pdf)
+      * [Activities package](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/activities_package.pdf)
+      * [remote SQL package](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/mssql_package.pdf)
+      * [table datatypes package](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/object_datatypes.pdf)
+      * [services package](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/services_package.pdf)
+      * [local SQLite package](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/sqlite_package.pdf)
+      * [local SQLite package](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/sqlite_package.pdf)
+    * dependecies
+      * [Activities dependecies](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/activities_dependecies.pdf)
+      * [Builder dependecies](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/builder_dependecies.pdf)
+      * [Services dependecies](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/services_dependecies.pdf)
+      * [Syncable tables dependecies](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/syncable_database_dependecies.pdf)
+      * [table dataclass dependecies](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/table_dataclass_dependecies.pdf)
+      * [Package dependecies](https://github.com/meitarsh/m.s-aluminium-manager-app/blob/master/pics/UML_10-06-2018/package_dependecies.pdf)
 
 <!--
 * [![Application API](https://img.shields.io/badge/Application-API-blue.svg)](https://github.com/meitarsh/m.s-aluminium-manager-app/wiki/API)
